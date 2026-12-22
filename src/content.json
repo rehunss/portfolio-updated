@@ -166,10 +166,10 @@
     },
     {
       "id": "divia-tt-transport",
-      "label": "TikTok transport carousel · Aug 12 snapshot",
+      "label": "TikTok transport carousel · Dec 22, 2026 live",
       "file": "proof/divia-transport-tiktok-aug12.html",
-      "alt": "Original TikTok carousel analytics showing 9,898 views, 180 saves, 104 shares and 13 new followers.",
-      "context": "Curated transcription of selected metrics from the supplied original screenshot. Campus-transport carousel posted July 27, 2026. Snapshot captured August 12; key metrics updated August 11. 9,898 views, 180 saves, 104 shares and 13 new followers. Team/account content. The lower chart covers the first seven days after posting, while the key metrics are the displayed snapshot. The original screenshot is retained locally.",
+      "alt": "TikTok carousel metrics showing 12.8K views, 523 likes, 209 saves, and 109 shares as of December 22, 2026.",
+      "context": "Posted July 27, 2026 (team/account content). Live public check on December 22, 2026: 12.8K views, 523 likes, 209 saves, 109 shares, and 5 comments (grown from Aug 12 internal snapshot of 9,898 views, 180 saves, 104 shares, and 13 new followers).",
       "excerpt": "proof/divia-transport-tiktok-aug12.html",
       "metricIds": [
         "tt-transport-views",
@@ -179,23 +179,23 @@
     },
     {
       "id": "divia-tt-tour",
-      "label": "TikTok campus tour · Aug 12 snapshot",
+      "label": "TikTok campus tour · Dec 22, 2026 live",
       "file": "proof/divia-tour-tiktok-aug12.html",
-      "alt": "Original TikTok campus-tour analytics with 9,745 views, 18 new followers and 12.5 seconds average watch time.",
-      "context": "Curated transcription of selected metrics from the supplied original screenshot. Keliling Fakultas di Unpad posted July 16, 2026. Snapshot captured August 12; key metrics updated August 11. 9,745 views, 18 new followers and 12.5 seconds average watch time. Team/account content. The original screenshot is retained locally.",
+      "alt": "TikTok campus-tour metrics showing 12.5K views, 644 likes, and 34 shares as of December 22, 2026.",
+      "context": "Keliling Fakultas di Unpad posted July 16, 2026 (team/account content). Live public check on December 22, 2026: 12.5K views, 644 likes, 34 shares, 30 saves, and 15 comments (grown from Aug 12 internal snapshot of 9,745 views, 18 new followers, and 12.5s avg watch time).",
       "excerpt": "proof/divia-tour-tiktok-aug12.html",
       "metricIds": [
         "tt-tour-views",
-        "tt-tour-follows",
-        "tt-tour-watch"
+        "tt-tour-likes",
+        "tt-tour-shares"
       ]
     },
     {
       "id": "divia-ig-tour",
-      "label": "Instagram campus tour · Aug 12 snapshot",
+      "label": "Instagram campus tour · Aug 12 analytics & Dec 22 likes",
       "file": "proof/divia-tour-instagram-aug12.html",
-      "alt": "Original Instagram campus-tour analytics with 3,765 views, 2,471 viewers and 6 follows.",
-      "context": "Curated transcription of selected metrics from the supplied original screenshot. Keliling Fakultas di Unpad Reel. Snapshot captured August 12, 2026; posting date is not displayed. 3,765 views, 2,471 viewers and 6 follows. Views and viewers are different measures. Team/account content. The original screenshot is retained locally.",
+      "alt": "Instagram campus-tour analytics with 3,765 views, 2,471 viewers, 6 follows, and 150 likes.",
+      "context": "Keliling Fakultas di Unpad Reel (team/account content). Internal Instagram analytics (Aug 12, 2026): 3,765 views, 2,471 viewers, and 6 follows. Public live check (Dec 22, 2026): 150 likes and 3 comments.",
       "excerpt": "proof/divia-tour-instagram-aug12.html",
       "metricIds": [
         "ig-tour-views",
@@ -205,10 +205,10 @@
     },
     {
       "id": "divia-tt-ambassadors",
-      "label": "TikTok event coverage · Aug 12 snapshot",
+      "label": "TikTok event coverage · Dec 22, 2026 live",
       "file": "proof/divia-ambassadors-tiktok-aug12.html",
-      "alt": "Original TikTok event-coverage analytics with 5,005 views, 302 likes and 22 shares.",
-      "context": "Curated transcription of selected metrics from the supplied original screenshot. Meet The Ambassadors / Festival Budaya Fikom Unpad posted June 27, 2026. Snapshot captured August 12; key metrics updated August 11. 5,005 views, 302 likes and 22 shares. Team/account content. The original screenshot is retained locally.",
+      "alt": "TikTok event-coverage metrics with 5,271 views, 306 likes, and 24 shares as of December 22, 2026.",
+      "context": "Meet The Ambassadors / Festival Budaya Fikom Unpad posted June 27, 2026 (team/account content). Live public check on December 22, 2026: 5,271 views, 306 likes, 24 shares, and 9 saves (grown from Aug 12 snapshot of 5,005 views, 302 likes, 22 shares).",
       "excerpt": "proof/divia-ambassadors-tiktok-aug12.html",
       "metricIds": [
         "tt-ambassadors-views",
@@ -699,35 +699,35 @@
     {
       "id": "tt-transport-views",
       "label": "Post views",
-      "value": 9898,
-      "display": "9,898",
+      "value": 12800,
+      "display": "12.8K",
       "unit": "views",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-transport",
-      "note": "Views of the July 27 photo carousel; not unique viewers."
+      "note": "Public TikTok views (523 likes) as of Dec 22, 2026; up from 9,898 views on Aug 12."
     },
     {
       "id": "tt-transport-saves",
       "label": "Saves",
-      "value": 180,
-      "display": "180",
+      "value": 209,
+      "display": "209",
       "unit": "saves",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-transport",
-      "note": "Saves on this TikTok carousel, separate from the Instagram account aggregate of 78."
+      "note": "Public TikTok bookmarks as of Dec 22, 2026; up from 180 saves on Aug 12."
     },
     {
       "id": "tt-transport-shares",
       "label": "Shares",
-      "value": 104,
-      "display": "104",
+      "value": 109,
+      "display": "109",
       "unit": "shares",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-transport",
-      "note": "Shares on this TikTok carousel."
+      "note": "Public TikTok shares as of Dec 22, 2026; up from 104 shares on Aug 12."
     },
     {
       "id": "tt-transport-follows",
@@ -738,18 +738,40 @@
       "period": "Snapshot Aug 12, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-transport",
-      "note": "New followers attributed by TikTok to this carousel; not net account growth."
+      "note": "New followers attributed by TikTok internal analytics on Aug 12."
     },
     {
       "id": "tt-tour-views",
       "label": "Video views",
-      "value": 9745,
-      "display": "9,745",
+      "value": 12500,
+      "display": "12.5K",
       "unit": "views",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-tour",
-      "note": "July 16 campus-tour video. Views can include repeated plays."
+      "note": "Public TikTok views as of Dec 22, 2026; up from 9,745 views on Aug 12."
+    },
+    {
+      "id": "tt-tour-likes",
+      "label": "Likes",
+      "value": 644,
+      "display": "644",
+      "unit": "likes",
+      "period": "Live Dec 22, 2026",
+      "attribution": "Divia team/account content",
+      "sourceId": "divia-tt-tour",
+      "note": "Public TikTok likes as of Dec 22, 2026 (alongside 30 saves and 15 comments)."
+    },
+    {
+      "id": "tt-tour-shares",
+      "label": "Shares",
+      "value": 34,
+      "display": "34",
+      "unit": "shares",
+      "period": "Live Dec 22, 2026",
+      "attribution": "Divia team/account content",
+      "sourceId": "divia-tt-tour",
+      "note": "Public TikTok shares as of Dec 22, 2026."
     },
     {
       "id": "tt-tour-follows",
@@ -809,35 +831,35 @@
     {
       "id": "tt-ambassadors-views",
       "label": "Video views",
-      "value": 5005,
-      "display": "5,005",
+      "value": 5271,
+      "display": "5,271",
       "unit": "views",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-ambassadors",
-      "note": "June 27 Festival Budaya event coverage."
+      "note": "Public TikTok views as of Dec 22, 2026; up from 5,005 views on Aug 12."
     },
     {
       "id": "tt-ambassadors-likes",
       "label": "Likes",
-      "value": 302,
-      "display": "302",
+      "value": 306,
+      "display": "306",
       "unit": "likes",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-ambassadors",
-      "note": "Likes on the selected TikTok video."
+      "note": "Public TikTok likes as of Dec 22, 2026; up from 302 likes on Aug 12."
     },
     {
       "id": "tt-ambassadors-shares",
       "label": "Shares",
-      "value": 22,
-      "display": "22",
+      "value": 24,
+      "display": "24",
       "unit": "shares",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-ambassadors",
-      "note": "Shares on the selected TikTok video."
+      "note": "Public TikTok shares as of Dec 22, 2026; up from 22 shares on Aug 12."
     },
     {
       "id": "ig-ambassadors-views",
@@ -1387,19 +1409,19 @@
   },
   "diviaPostCases": {
     "title": "Useful stories. Measurable response.",
-    "snapshot": "Selected post results / Aug 2 & Aug 12, 2026 snapshots",
-    "context": "Team/account content across TikTok and Instagram. Each post is paired with its native platform metrics and original proof.",
-    "takeaway": "Practical campus guides earned the highest saves, shares, and official institutional amplification—proving the value of hyper-local utility content.",
+    "snapshot": "Selected post results / TikTok live Dec 22, 2026 · IG analytics Aug 2 & Aug 12",
+    "context": "Team/account content across TikTok and Instagram. TikTok metrics reflect live public counts checked December 22, 2026; Instagram metrics preserve internal insights (plus Dec 22 public likes).",
+    "takeaway": "Practical campus guides earned the highest saves, shares, and official institutional amplification—continuing to grow organically months after publication.",
     "cases": [
       {
         "id": "transport",
         "title": "A guide students kept—and campus leadership amplified.",
         "name": "Cara Mudah Navigasi Angkutan Kampus Unpad",
-        "description": "An eight-slide campus-transport guide paired a daily student need with a saveable format—earning strong cross-platform traction and an official repost from Direktorat Kemahasiswaan Unpad (@ditmawa.unpad).",
+        "description": "An eight-slide campus-transport guide paired a daily student need with a saveable format—growing to 12.8K TikTok views (523 likes, 209 saves) and earning an official Instagram repost from Direktorat Kemahasiswaan Unpad (@ditmawa.unpad).",
         "platforms": [
           {
             "name": "TikTok",
-            "period": "Photo carousel / posted July 27, 2026",
+            "period": "Photo carousel / posted July 27, 2026 · live Dec 22, 2026",
             "metricIds": [
               "tt-transport-views",
               "tt-transport-saves",
@@ -1438,15 +1460,15 @@
         "id": "tour",
         "title": "Campus discovery, across platforms.",
         "name": "POV: Keliling Fakultas di Unpad",
-        "description": "The campus-tour topic recorded views and follower actions on both platforms. Each result is reported separately.",
+        "description": "The campus-tour topic continued drawing organic discovery—reaching 12.5K views and 644 likes on TikTok alongside 3,765 views (150 likes) on Instagram Reels.",
         "platforms": [
           {
             "name": "TikTok",
-            "period": "Video / posted July 16, 2026",
+            "period": "Video / posted July 16, 2026 · live Dec 22, 2026",
             "metricIds": [
               "tt-tour-views",
-              "tt-tour-follows",
-              "tt-tour-watch"
+              "tt-tour-likes",
+              "tt-tour-shares"
             ],
             "proofId": "divia-tt-tour",
             "cover": {
@@ -1459,7 +1481,7 @@
           },
           {
             "name": "Instagram",
-            "period": "Reel / posting date not displayed",
+            "period": "Reel / Aug 12 internal analytics · 150 likes live Dec 22",
             "metricIds": [
               "ig-tour-views",
               "ig-tour-viewers",
@@ -1484,7 +1506,7 @@
         "platforms": [
           {
             "name": "TikTok",
-            "period": "Video / posted June 27, 2026",
+            "period": "Video / posted June 27, 2026 · live Dec 22, 2026",
             "metricIds": [
               "tt-ambassadors-views",
               "tt-ambassadors-likes",
@@ -1501,7 +1523,7 @@
           },
           {
             "name": "Instagram",
-            "period": "Reel / posting date not displayed",
+            "period": "Reel / Aug 12 internal analytics · 121 likes live Dec 22",
             "metricIds": [
               "ig-ambassadors-views",
               "ig-ambassadors-likes",
