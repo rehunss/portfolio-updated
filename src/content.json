@@ -192,14 +192,14 @@
     },
     {
       "id": "divia-ig-tour",
-      "label": "Instagram campus tour · Aug 12 analytics & Dec 22 likes",
+      "label": "Instagram campus tour · Dec 22, 2026 live",
       "file": "proof/divia-tour-instagram-aug12.html",
-      "alt": "Instagram campus-tour analytics with 3,765 views, 2,471 viewers, 6 follows, and 150 likes.",
-      "context": "Keliling Fakultas di Unpad Reel (team/account content). Internal Instagram analytics (Aug 12, 2026): 3,765 views, 2,471 viewers, and 6 follows. Public live check (Dec 22, 2026): 150 likes and 3 comments.",
+      "alt": "Instagram campus-tour metrics with 4,254 views, 150 likes, and 6 follows (plus 2,471 viewers on Aug 12 analytics).",
+      "context": "Keliling Fakultas di Unpad Reel (team/account content). Live public check on December 22, 2026: 4,254 views, 150 likes, and 3 comments (grown from Aug 12 internal analytics of 3,765 views, 2,471 viewers, and 6 follows).",
       "excerpt": "proof/divia-tour-instagram-aug12.html",
       "metricIds": [
         "ig-tour-views",
-        "ig-tour-viewers",
+        "ig-tour-likes",
         "ig-tour-follows"
       ]
     },
@@ -218,10 +218,10 @@
     },
     {
       "id": "divia-ig-ambassadors",
-      "label": "Instagram event coverage · Aug 12 snapshot",
+      "label": "Instagram event coverage · Dec 22, 2026 live",
       "file": "proof/divia-ambassadors-instagram-aug12.html",
-      "alt": "Original Instagram event-coverage analytics with 3,444 views, 121 likes and 13.1 seconds average watch time.",
-      "context": "Curated transcription of selected metrics from the supplied original screenshot. Meet The Ambassadors Reel. Snapshot captured August 12, 2026; posting date is not displayed. 3,444 views, 121 likes and 13.1 seconds average watch time. Team/account content. The original screenshot is retained locally.",
+      "alt": "Instagram event-coverage metrics with 3,513 views, 121 likes, and 13.1 seconds average watch time.",
+      "context": "Meet The Ambassadors Reel (team/account content). Live public check on December 22, 2026: 3,513 views and 121 likes (grown from Aug 12 internal analytics of 3,444 views, 121 likes, and 13.1s average watch time).",
       "excerpt": "proof/divia-ambassadors-instagram-aug12.html",
       "metricIds": [
         "ig-ambassadors-views",
@@ -231,10 +231,11 @@
     },
     {
       "id": "divia-ig-transport",
-      "label": "Instagram transport carousel · Aug 2 snapshot",
+      "label": "Instagram transport carousel · Dec 22 likes & Aug 2 insights",
       "file": "proof/divia-transport-instagram.jpg",
-      "alt": "Original Instagram post screenshot for Cara Mudah Navigasi Angkutan Kampus Unpad showing 7.9K views, 150 likes, 51 shares, 5 reposts, and a repost by ditmawa.unpad.",
-      "context": "Original Instagram screenshot captured August 2, 2026 (six days after July 27 posting). Recorded 7.9K views, 150 likes, 51 shares, and 5 reposts—including an official repost by @ditmawa.unpad (Direktorat Kemahasiswaan Unpad). Team/account content.",
+      "alt": "Original Instagram post screenshot for Cara Mudah Navigasi Angkutan Kampus Unpad showing 7.9K views, 51 shares, and an official repost by ditmawa.unpad (grown to 179 likes and 7 reposts on Dec 22, 2026).",
+      "url": "https://www.instagram.com/diviaunpadtv/p/DbSU8nBkjY7/",
+      "context": "Posted July 27, 2026 (team/account content). Live Instagram check on December 22, 2026: 179 likes and 7 reposts (grown from August 2 internal screenshot of 7.9K views, 150 likes, 51 shares, and 5 reposts, including an official repost by @ditmawa.unpad).",
       "width": 1080,
       "height": 2400
     }
@@ -575,13 +576,13 @@
     {
       "id": "ig-transport-likes",
       "label": "Likes",
-      "value": 150,
-      "display": "150",
+      "value": 179,
+      "display": "179",
       "unit": "likes",
-      "period": "Snapshot Aug 2, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-ig-transport",
-      "note": "Includes like and repost from @ditmawa.unpad."
+      "note": "Live Instagram likes (with 7 reposts) as of Dec 22, 2026; up from 150 likes on Aug 2 (including @ditmawa.unpad)."
     },
     {
       "id": "ig-transport-shares",
@@ -798,13 +799,24 @@
     {
       "id": "ig-tour-views",
       "label": "Reel views",
-      "value": 3765,
-      "display": "3,765",
+      "value": 4254,
+      "display": "4,254",
       "unit": "views",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-ig-tour",
-      "note": "Views are distinct from the 2,471 viewers displayed. Posting date is not shown."
+      "note": "Public Instagram Reel views as of Dec 22, 2026; up from 3,765 views on Aug 12."
+    },
+    {
+      "id": "ig-tour-likes",
+      "label": "Likes",
+      "value": 150,
+      "display": "150",
+      "unit": "likes",
+      "period": "Live Dec 22, 2026",
+      "attribution": "Divia team/account content",
+      "sourceId": "divia-ig-tour",
+      "note": "Public Instagram likes as of Dec 22, 2026 (alongside 3 comments)."
     },
     {
       "id": "ig-tour-viewers",
@@ -864,13 +876,13 @@
     {
       "id": "ig-ambassadors-views",
       "label": "Reel views",
-      "value": 3444,
-      "display": "3,444",
+      "value": 3513,
+      "display": "3,513",
       "unit": "views",
-      "period": "Snapshot Aug 12, 2026",
+      "period": "Live Dec 22, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-ig-ambassadors",
-      "note": "Views on the selected Instagram Reel. Posting date is not shown."
+      "note": "Public Instagram Reel views as of Dec 22, 2026; up from 3,444 views on Aug 12."
     },
     {
       "id": "ig-ambassadors-likes",
@@ -1409,8 +1421,8 @@
   },
   "diviaPostCases": {
     "title": "Useful stories. Measurable response.",
-    "snapshot": "Selected post results / TikTok live Dec 22, 2026 · IG analytics Aug 2 & Aug 12",
-    "context": "Team/account content across TikTok and Instagram. TikTok metrics reflect live public counts checked December 22, 2026; Instagram metrics preserve internal insights (plus Dec 22 public likes).",
+    "snapshot": "Selected post results / Live Dec 22, 2026 (TikTok & Instagram)",
+    "context": "Team/account content across TikTok and Instagram. All six posts reflect live public counts checked December 22, 2026, paired with verified internal insights (Aug 2 & Aug 12).",
     "takeaway": "Practical campus guides earned the highest saves, shares, and official institutional amplification—continuing to grow organically months after publication.",
     "cases": [
       {
@@ -1438,7 +1450,7 @@
           },
           {
             "name": "Instagram",
-            "period": "8-slide carousel / posted July 27, 2026 (Aug 2 snapshot)",
+            "period": "8-slide carousel / posted July 27, 2026 · likes live Dec 22 (views Aug 2)",
             "endorsement": "Reposted by @ditmawa.unpad",
             "metricIds": [
               "ig-transport-views",
@@ -1451,7 +1463,7 @@
               "alt": "Instagram carousel cover: Cara Mudah Navigasi Angkutan Kampus Unpad with Direktorat Kemahasiswaan Unpad repost badge",
               "width": 1080,
               "height": 1350,
-              "postUrl": "https://www.instagram.com/diviaunpadtv/"
+              "postUrl": "https://www.instagram.com/diviaunpadtv/p/DbSU8nBkjY7/"
             }
           }
         ]
@@ -1460,7 +1472,7 @@
         "id": "tour",
         "title": "Campus discovery, across platforms.",
         "name": "POV: Keliling Fakultas di Unpad",
-        "description": "The campus-tour topic continued drawing organic discovery—reaching 12.5K views and 644 likes on TikTok alongside 3,765 views (150 likes) on Instagram Reels.",
+        "description": "The campus-tour topic continued drawing organic discovery—reaching 12.5K views and 644 likes on TikTok alongside 4,254 views and 150 likes on Instagram Reels.",
         "platforms": [
           {
             "name": "TikTok",
@@ -1481,10 +1493,10 @@
           },
           {
             "name": "Instagram",
-            "period": "Reel / Aug 12 internal analytics · 150 likes live Dec 22",
+            "period": "Reel / live Dec 22, 2026 · follows from Aug 12 analytics",
             "metricIds": [
               "ig-tour-views",
-              "ig-tour-viewers",
+              "ig-tour-likes",
               "ig-tour-follows"
             ],
             "proofId": "divia-ig-tour",
@@ -1523,7 +1535,7 @@
           },
           {
             "name": "Instagram",
-            "period": "Reel / Aug 12 internal analytics · 121 likes live Dec 22",
+            "period": "Reel / live Dec 22, 2026 · watch time from Aug 12 analytics",
             "metricIds": [
               "ig-ambassadors-views",
               "ig-ambassadors-likes",
