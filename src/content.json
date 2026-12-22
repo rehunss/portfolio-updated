@@ -238,6 +238,34 @@
       "context": "Posted July 27, 2026 (team/account content). Live Instagram check on December 22, 2026: 179 likes and 7 reposts (grown from August 2 internal screenshot of 7.9K views, 150 likes, 51 shares, and 5 reposts, including an official repost by @ditmawa.unpad).",
       "width": 1080,
       "height": 2400
+    },
+    {
+      "id": "f1-channel",
+      "label": "@allyouneedtoknowf1 · TikTok profile & pinned hits",
+      "file": "proof/f1-channel.png",
+      "alt": "Public TikTok profile for @allyouneedtoknowf1 showing original 3D F1 animation explainers including pinned 32.9K and 15.8K view videos.",
+      "url": "https://www.tiktok.com/@allyouneedtoknowf1",
+      "urlLabel": "Visit TikTok channel",
+      "excerpt": "proof/f1-studio-audit-dec22.html",
+      "context": "Solo independent 3D F1 animation channel (@allyouneedtoknowf1). Public TikTok profile captured December 22, 2026 showing pinned breakout animations (33.0K and 16.0K Studio views) alongside the December 2026 Studio audit.",
+      "width": 714,
+      "height": 626
+    },
+    {
+      "id": "f1-studio-audit",
+      "label": "F1 TikTok & YouTube Studio audit · Dec 22, 2026",
+      "file": "proof/f1-studio-audit-dec22.html",
+      "alt": "Structured Studio audit excerpt for @allyouneedtoknowf1 covering 83.3K TikTok 28-day views and 8,097 YouTube Shorts pilot views.",
+      "url": "https://www.youtube.com/channel/UCKm4MoL938Adn-sOnMv9Siw",
+      "urlLabel": "Visit YouTube channel",
+      "excerpt": "proof/f1-studio-audit-dec22.html",
+      "metricIds": [
+        "f1-tt-views",
+        "f1-tt-likes",
+        "f1-tt-shares",
+        "f1-yt-views"
+      ],
+      "context": "Verified from the December 2026 TikTok Studio (28-day rolling window, captured Dec 22, 2026; 28 published videos) and YouTube Shorts pilot (Dec 1-7, 2026; 6 published Shorts) tracking workbook."
     }
   ],
   "projects": [
@@ -331,6 +359,34 @@
       "logoAlt": "Cakradata logo",
       "logoWidth": 600,
       "logoHeight": 201
+    },
+    {
+      "id": "f1",
+      "chapter": "04",
+      "name": "All You Need to Know F1",
+      "category": "Independent content lab · AI-assisted 3D production",
+      "period": "Nov-Dec 2026",
+      "headline": "Turning technical motorsport into 3D short-form stories.",
+      "narrative": "I built @allyouneedtoknowf1 from scratch as a solo content lab—combining AI-assisted 3D animation workflows with retention-led storytelling across TikTok and YouTube Shorts. Over a four-week pilot (28 TikToks and 6 YouTube Shorts), the channel generated 83.3K TikTok views (96.1% algorithmic For You discovery) and 8,097 YouTube Shorts views, while structured pacing tests proved 30–48s hooks outperformed 62–79s cuts by up to 100×.",
+      "contribution": "Solo end-to-end ownership: niche positioning, scriptwriting, AI-assisted 3D animation pipeline, publishing cadence, and retention/A-B analytics.",
+      "takeaway": "Lead with visual conflict in frame one, keep TikTok pacing under 48 seconds, and cross-post track explainers to YouTube Shorts where educational watch time compounds.",
+      "sample": "assets/f1-960.png",
+      "sampleAlt": "Public TikTok profile for @allyouneedtoknowf1 showing original 3D F1 animation explainers.",
+      "sampleCaption": "Solo channel · @allyouneedtoknowf1 on TikTok & YouTube Shorts",
+      "sourceIds": [
+        "f1-channel",
+        "f1-studio-audit"
+      ],
+      "metricIds": [
+        "f1-tt-views",
+        "f1-top-views",
+        "f1-top-watch",
+        "f1-yt-views"
+      ],
+      "logo": "logos/f1-mark.png",
+      "logoAlt": "All You Need to Know F1 3D car mark",
+      "logoWidth": 240,
+      "logoHeight": 240
     }
   ],
   "metrics": [
@@ -905,6 +961,116 @@
       "attribution": "Divia team/account content",
       "sourceId": "divia-ig-ambassadors",
       "note": "Average watch time shown by Instagram."
+    },
+    {
+      "id": "f1-tt-views",
+      "label": "TikTok 28d views",
+      "value": 83300,
+      "display": "83.3K",
+      "unit": "views",
+      "period": "28d window · Dec 22, 2026",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "96.1% algorithmic For You discovery across 28 published 3D animated videos (+3,952.3% vs. prior period)."
+    },
+    {
+      "id": "f1-tt-viewers",
+      "label": "Total viewers (28d)",
+      "value": 59400,
+      "display": "59.4K",
+      "unit": "viewers",
+      "period": "28d window · Dec 22, 2026",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "58.9K new viewers; 85.5% aged 18-34 across SEA & global markets (Malaysia 22.3%, Indonesia 14.0%, Philippines 12.9%)."
+    },
+    {
+      "id": "f1-tt-likes",
+      "label": "TikTok likes (28d)",
+      "value": 5400,
+      "display": "5.4K",
+      "unit": "likes",
+      "period": "28d window · Dec 22, 2026",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "+3,862.5% vs. prior period; led by 3,497 likes on the pinned 39s pit-wall POV skit."
+    },
+    {
+      "id": "f1-tt-shares",
+      "label": "TikTok shares (28d)",
+      "value": 630,
+      "display": "630",
+      "unit": "shares",
+      "period": "28d window · Dec 22, 2026",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "Driven by Ferrari vs. Donkey (361 shares) and the pinned pit-wall POV skit (250 shares, 218 saves)."
+    },
+    {
+      "id": "f1-top-views",
+      "label": "Top video views",
+      "value": 33000,
+      "display": "33.0K",
+      "unit": "views",
+      "period": "Dec 10 post · Dec 22 Studio",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "Pinned 39s skit ('POV: your pit wall is actively fighting you for P1'): 3,497 likes, 250 shares, 218 saves, +23 follows."
+    },
+    {
+      "id": "f1-top-watch",
+      "label": "Top full-watch rate",
+      "value": 39.4,
+      "display": "39.4%",
+      "unit": "% watched full video",
+      "period": "Dec 10 post · Dec 22 Studio",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "17.14s average watch time on the 39s breakout video, vs. 4.0%-13.8% on 62-79s videos."
+    },
+    {
+      "id": "f1-yt-views",
+      "label": "YouTube Shorts views",
+      "value": 8097,
+      "display": "8,097",
+      "unit": "views",
+      "period": "6-Short pilot · Dec 1-7, 2026",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "6 published Shorts; Circuit Stories (Mandalika 1,295 & Monza 1,137) earned 3-5× higher reach than on TikTok."
+    },
+    {
+      "id": "f1-yt-hours",
+      "label": "YouTube watch time",
+      "value": 33.1,
+      "display": "33.1h",
+      "unit": "hours",
+      "period": "Studio export · Dec 5 cutoff",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "33.14 hours watched across pilot Shorts, led by Slipstream (18.85 hrs, 39.4% avg viewed)."
+    },
+    {
+      "id": "f1-yt-retention",
+      "label": "Avg % viewed (YT)",
+      "value": 22.0,
+      "display": "22.0%",
+      "unit": "avg retention",
+      "period": "Studio export · Dec 5 cutoff",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "Top Shorts retention: Slipstream (39.4%) and Monza Temple of Speed (33.1%)."
+    },
+    {
+      "id": "f1-yt-top",
+      "label": "Top Short views (YT)",
+      "value": 2879,
+      "display": "2,879",
+      "unit": "views",
+      "period": "Dec 4 Short · Dec 7 live",
+      "attribution": "@allyouneedtoknowf1 (Solo)",
+      "sourceId": "f1-studio-audit",
+      "note": "How Does Slipstream Help an F1 Car Overtake? (65s): 46 likes, 25.6s avg view, 18.85 hrs watch time."
     }
   ],
   "audience": {
@@ -1144,6 +1310,11 @@
       "name": "Recruitment & team coordination",
       "example": "A 15-person HR team at Home Theatre, including recruitment and internal conflict resolution.",
       "project": "theatre"
+    },
+    {
+      "name": "AI-assisted content production & retention testing",
+      "example": "Solo 3D F1 animation lab (@allyouneedtoknowf1) generating 91.4K+ organic views and 30–48s vs. 62–79s retention tests.",
+      "project": "f1"
     }
   ],
   "certification": {
@@ -1417,7 +1588,69 @@
           "height": 1477
         }
       ]
+    },
+    "f1": {
+      "src": "assets/f1-960.png",
+      "width": 714,
+      "height": 626,
+      "variants": [
+        {
+          "src": "assets/f1-480.png",
+          "width": 480,
+          "height": 421
+        },
+        {
+          "src": "assets/f1-960.png",
+          "width": 714,
+          "height": 626
+        },
+        {
+          "src": "assets/f1-1440.png",
+          "width": 714,
+          "height": 626
+        }
+      ]
     }
+  },
+  "f1Experiment": {
+    "retentionRows": [
+      {
+        "label": "Pit wall POV skit (39s)",
+        "fullWatch": 39.4,
+        "views": "33.0K",
+        "group": "short"
+      },
+      {
+        "label": "Overcut strategy (38s)",
+        "fullWatch": 27.8,
+        "views": "4,018",
+        "group": "short"
+      },
+      {
+        "label": "Turn an F1 car on (42s)",
+        "fullWatch": 23.7,
+        "views": "3,561",
+        "group": "short"
+      },
+      {
+        "label": "Double-stack pit stop (48s)",
+        "fullWatch": 19.8,
+        "views": "2,431",
+        "group": "short"
+      },
+      {
+        "label": "Ferrari vs. Donkey (30s)",
+        "fullWatch": 16.1,
+        "views": "16.0K",
+        "group": "short"
+      },
+      {
+        "label": "Longer comedy batch (62–79s avg)",
+        "fullWatch": 8.7,
+        "views": "200–344",
+        "group": "long"
+      }
+    ]
   },
   "diviaPostCases": {
     "title": "Useful stories. Measurable response.",
