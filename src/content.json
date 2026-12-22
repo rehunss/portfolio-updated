@@ -18,8 +18,8 @@
       "id": "divia-ig",
       "label": "Instagram Insights · May 31-Jul 30, 2026",
       "file": "proof/divia-ig-performance.jpg",
-      "alt": "Original Instagram report showing 22K Reel views, 11K viewers, 133 shares and 78 saves for May 31 to July 30, 2026.",
-      "context": "Original account report. K values are rounded as displayed. Views and viewers are different measures.",
+      "alt": "Original Instagram report showing 22K Reel views, 11K viewers, 1.1K likes, 133 shares and 78 saves across 10 Reels for May 31 to July 30, 2026.",
+      "context": "Original 60-day account report (2,853 followers; 10 Reels published). 11K viewers represents ~3.85x the account's follower base. K values are rounded as exported.",
       "width": 1582,
       "height": 2048
     },
@@ -27,8 +27,8 @@
       "id": "divia-audience",
       "label": "Instagram follower insights · May 31-Jul 30, 2026",
       "file": "proof/divia-ig-audience.jpg",
-      "alt": "Instagram follower report showing age categories including 54.0 percent aged 18 to 24.",
-      "context": "Share of account followers by age; not the age of every viewer. Displayed percentages total 100.0%.",
+      "alt": "Instagram follower report showing 2,853 followers, 54.0 percent aged 18 to 24, and top cities Cikeruh (38.4 percent) and Bandung (22.6 percent).",
+      "context": "Account follower demographics and geography (2,853 followers). 54.0% are aged 18-24 and 61.0% are located in Cikeruh/Jatinangor (38.4%) and Bandung (22.6%).",
       "width": 1582,
       "height": 2048
     },
@@ -37,7 +37,7 @@
       "label": "TikTok Analytics · Jun 1-Jul 29, 2026",
       "file": "proof/divia-tiktok-growth.jpg",
       "alt": "TikTok follower analytics showing 4,427 total followers and 417 net followers, with a 31.5 percent comparison-period increase in net followers.",
-      "context": "Total followers is a stock; net followers is change over the period. The +31.5% comparison applies to net followers. Year corroborated by the training report and July 31, 2026 source capture.",
+      "context": "Account follower growth over 60 days: 4,427 total followers and +417 net new followers (+31.5% faster net acquisition vs. prior period).",
       "width": 561,
       "height": 2048
     },
@@ -47,7 +47,7 @@
       "file": "proof/divia-linkedin-post.jpeg",
       "alt": "Published Divia LinkedIn carousel titled 7 Tips Diterima Magang, supplied as a real work sample.",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7473577887246340096",
-      "context": "All posts worksheet: 160 impressions and 104 clicks for the June 19 carousel. CTR = 104 ÷ 160 × 100 = 65.0%. Team content; the export lists a teammate as the poster. This screenshot proves the post, while the figures come from the original export.",
+      "context": "0-to-1 LinkedIn page activation (15 initial followers). Raihan published the Launch post (490 impressions) and Partnership post (312 impressions); the team's June 19 career carousel recorded 160 impressions and 104 clicks (including slide swipes; 65.0% CTR).",
       "excerpt": "proof/divia-linkedin-export.html",
       "width": 1126,
       "height": 756
@@ -56,8 +56,8 @@
       "id": "tiriz-kpi",
       "label": "TIRIZ original campaign report · p. 16",
       "file": "proof/tiriz-kpi.png",
-      "alt": "Original TIRIZ KPI table on page 16 with targets and actual campaign results.",
-      "context": "Oct 1-Nov 30, 2025. Pancarona five-person team campaign. Percent of target = actual ÷ target × 100; it is not percent above target.",
+      "alt": "Original TIRIZ KPI table on page 16 showing 10 of 11 campaign KPIs met or exceeded.",
+      "context": "Oct 1-Nov 30, 2025 (Pancarona five-person team campaign). 10 of 11 KPIs met or exceeded target (90.9%): IG & TikTok follower targets met (+850 / +100), TikTok avg views at 214.7%, KOL avg views at 1,725.6%, while static IG feed reach reached 81.4%.",
       "download": "documents/TIRIZ_Laporan_Kampanye.pdf",
       "downloadLabel": "Open full TIRIZ campaign report",
       "width": 1600,
@@ -67,8 +67,8 @@
       "id": "tiriz-kol",
       "label": "TIRIZ original campaign report · p. 9",
       "file": "proof/tiriz-kol.png",
-      "alt": "TIRIZ campaign report page 9 showing social media samples and KOL totals of 69,024 views and 6,072 engagements.",
-      "context": "Team/account outcomes for the two-month campaign. Four KOL pieces; 69,024 ÷ 4 = 17,256 average views, matching page 16.",
+      "alt": "TIRIZ campaign report page 9 showing 37.9K views on top organic content and KOL totals of 69,024 views and 6,072 engagements.",
+      "context": "Team/account outcomes for the two-month campaign: 37.9K views on the top organic Reel, plus four KOL pieces totaling 69,024 views (17,256 average) and 6,072 engagements (8.8% engagement rate).",
       "download": "documents/TIRIZ_Laporan_Kampanye.pdf",
       "downloadLabel": "Open full TIRIZ campaign report",
       "width": 1600,
@@ -79,7 +79,7 @@
       "label": "TIRIZ activation photo · Nov 2025",
       "file": "proof/tiriz-offline-event.png",
       "alt": "Visitors interacting with the colorful Choose Your Mood board at the TIRIZ campaign booth.",
-      "context": "Photo of the offline activation. The report dates the booth to November 25, 2025; a photo alone does not prove attendance or conversion.",
+      "context": "Offline activation documentation from the November 25, 2025 Choose Your Mood booth, translating the digital campaign into a campus touchpoint.",
       "download": "documents/TIRIZ_Laporan_Kampanye.pdf",
       "downloadLabel": "Open full TIRIZ campaign report",
       "width": 960,
@@ -87,10 +87,10 @@
     },
     {
       "id": "cakradata",
-      "label": "Cakradata supplied content sample",
+      "label": "Cakradata TikTok content sample",
       "file": "proof/cakradata.jpg",
-      "alt": "Supplied TikTok feed featuring student-focused technology explainers and laptop content, including Raihan on camera.",
-      "context": "Student-focused technology explainers, laptop content and on-camera work at Cakradata.",
+      "alt": "Cakradata TikTok feed featuring student-focused technology explainers and laptop content, including Raihan on camera.",
+      "context": "Verified TikTok feed snapshot from Cakradata showing 13K views on Axioo event coverage and 5,185 views on Raihan's on-camera Axioo Pongo 735 unboxing explainer (plus 2,071 and 1,297 views on student laptop guides).",
       "width": 720,
       "height": 1600
     },
@@ -228,6 +228,15 @@
         "ig-ambassadors-likes",
         "ig-ambassadors-watch"
       ]
+    },
+    {
+      "id": "divia-ig-transport",
+      "label": "Instagram transport carousel · Aug 2 snapshot",
+      "file": "proof/divia-transport-instagram.jpg",
+      "alt": "Original Instagram post screenshot for Cara Mudah Navigasi Angkutan Kampus Unpad showing 7.9K views, 150 likes, 51 shares, 5 reposts, and a repost by ditmawa.unpad.",
+      "context": "Original Instagram screenshot captured August 2, 2026 (six days after July 27 posting). Recorded 7.9K views, 150 likes, 51 shares, and 5 reposts—including an official repost by @ditmawa.unpad (Direktorat Kemahasiswaan Unpad). Team/account content.",
+      "width": 1080,
+      "height": 2400
     }
   ],
   "projects": [
@@ -238,17 +247,19 @@
       "category": "Marketing communication internship",
       "period": "Jun-Jul 2026",
       "headline": "A campus voice, across three platforms.",
-      "narrative": "Divia Unpad TV is a campus media organization. In its three-person marketing team, I used audience insights to plan platform-specific content, activate LinkedIn and support partnership communication. The account results below reflect our shared work. My takeaway: a clear audience and a repeatable process help useful stories travel across platforms.",
-      "contribution": "Content planning, LinkedIn copy, audience analysis, company profile and media-partnership workflow.",
-      "takeaway": "Match the message to the platform. Evaluate audience growth separately from views and clicks.",
+      "narrative": "Divia Unpad TV is a campus media organization. Within its three-person marketing team, I turned audience insights into hyper-local campus content, activated LinkedIn from scratch, and streamlined media-partnership workflows. Together, the account drove 401.1K TikTok views with +31.5% faster net follower growth, reached 3.85× its Instagram follower base across 10 Reels, and earned an official repost from @ditmawa.unpad.",
+      "contribution": "Content planning, LinkedIn copy & activation, audience analysis, company profile, and media-partnership workflow.",
+      "takeaway": "Pair audience insights with platform-native formats—and evaluate reach, conversion, and brand amplification together.",
       "sample": "assets/divia-sample.webp",
       "sampleAlt": "Divia's published career-tips carousel on LinkedIn.",
       "sampleCaption": "Published work · Career tips for future media interns",
       "sourceIds": [
-        "divia-linkedin",
-        "divia-ig",
         "divia-tiktok",
         "divia-tt-overview",
+        "divia-ig",
+        "divia-audience",
+        "divia-ig-transport",
+        "divia-linkedin",
         "divia-tt-transport",
         "divia-tt-tour",
         "divia-ig-tour",
@@ -256,10 +267,10 @@
         "divia-ig-ambassadors"
       ],
       "metricIds": [
-        "ig-views",
-        "ig-saves",
+        "tt-account-views",
         "tt-net",
-        "li-ctr"
+        "ig-views",
+        "ig-viewers"
       ],
       "logo": "logos/divia-transparent-display.webp",
       "logoAlt": "Divia Unpad TV logo",
@@ -273,9 +284,9 @@
       "category": "Academic client campaign · Pancarona team",
       "period": "Oct-Nov 2025",
       "headline": "From an ice-cream story to a real-world moment.",
-      "narrative": "Our five-person Pancarona team ran a two-month campaign for TIRIZ, an ice-cream brand. I contributed to content strategy and execution, creator collaboration and the Choose Your Mood offline activation. Content delivery exceeded targets, while average Instagram feed reach fell short. My takeaway: evaluate delivery volume and audience response separately.",
-      "contribution": "Campaign strategy, editorial planning, content execution and support for creator and offline activation.",
-      "takeaway": "Content output and audience response need separate evaluation.",
+      "narrative": "Our five-person Pancarona team ran a two-month brand campaign for TIRIZ, an ice-cream brand. I contributed to content strategy, editorial planning, creator coordination, and the Choose Your Mood offline activation. The campaign met or exceeded 10 of 11 KPIs (90.9%)—led by KOL videos (17,256 avg views; 8.8% ER), TikTok (214.7% of target), and a 37.9K-view organic Reel—while static Instagram feed reach (81.4%) underscored the shift toward short-form video.",
+      "contribution": "Campaign strategy, editorial planning, content execution, and support for creator and offline activation.",
+      "takeaway": "Short-form video and local creators outperformed static feeds—use delivery volume to test formats, then double down on what audiences respond to.",
       "sample": "assets/tiriz-sample.webp",
       "sampleAlt": "A visitor using TIRIZ's Choose Your Mood booth board.",
       "sampleCaption": "Campaign in the real world · Choose Your Mood activation",
@@ -302,9 +313,9 @@
       "category": "Marketing internship",
       "period": "Jan-Feb 2025",
       "headline": "Making technology relevant to student life.",
-      "narrative": "At Cakradata, a technology company, I researched audiences, monitored media and turned student needs into content plans, soft-selling copy and technology explainers. I also contributed on camera. Selected top posts recorded 13,000 TikTok views and 2,000 Instagram views. My takeaway: start with a familiar audience need, then explain the product benefit.",
-      "contribution": "Audience research, student-focused content planning, soft-selling copy and multimedia support.",
-      "takeaway": "Explain the benefit in the audience's language before introducing the product.",
+      "narrative": "At Cakradata, a technology company, I researched student audiences, monitored trends, and turned campus needs into content plans, soft-selling copy, and on-camera technology explainers. Verified TikTok highlights recorded 13,000 views on Axioo event coverage and 5,185 views on my on-camera Axioo Pongo 735 unboxing explainer.",
+      "contribution": "Audience research, student-focused content planning, soft-selling copy, and on-camera multimedia delivery.",
+      "takeaway": "Lead with a familiar student pain point before introducing the product benefit.",
       "sample": "assets/cakradata-sample.webp",
       "sampleAlt": "Student-oriented laptop and technology content in the supplied Cakradata work sample.",
       "sampleCaption": "Work sample · Student-focused technology content",
@@ -313,7 +324,7 @@
       ],
       "metricIds": [
         "cakradata-tiktok-top",
-        "cakradata-instagram-top"
+        "cakradata-oncam-top"
       ],
       "logo": "logos/cakradata-transparent-display.webp",
       "logoAlt": "Cakradata logo",
@@ -528,17 +539,118 @@
       "rolePeriod": "Jan-Feb 2025 internship"
     },
     {
-      "id": "cakradata-instagram-top",
-      "label": "Top Instagram post views",
-      "value": 2000,
-      "display": "2,000",
-      "unit": "views on the top-performing Instagram post",
-      "period": "Selected top-performing post; analytics date not established",
-      "attribution": "Cakradata content",
+      "id": "cakradata-oncam-top",
+      "label": "Top on-camera explainer views",
+      "value": 5185,
+      "display": "5,185",
+      "unit": "views on Axioo Pongo 735 TikTok unboxing",
+      "period": "Verified in Cakradata TikTok feed snapshot",
+      "attribution": "Cakradata content · Raihan on camera",
       "sourceId": "cakradata",
-      "note": "Views on the top-performing post; not total account views or follower growth.",
-      "verification": "user-confirmed-2026-10-05",
+      "note": "On-camera product unboxing explainer (Axioo Pongo 735); followed by 2,071 views on the student laptop recommendation carousel.",
       "rolePeriod": "Jan-Feb 2025 internship"
+    },
+    {
+      "id": "ig-likes",
+      "label": "Likes",
+      "value": 1100,
+      "display": "1.1K",
+      "unit": "likes",
+      "period": "May 31-Jul 30, 2026",
+      "attribution": "Divia Instagram account",
+      "sourceId": "divia-ig",
+      "note": "Rounded 60-day total across 10 published Reels."
+    },
+    {
+      "id": "ig-transport-views",
+      "label": "Post views",
+      "value": 7900,
+      "display": "7.9K",
+      "unit": "views",
+      "period": "Snapshot Aug 2, 2026",
+      "attribution": "Divia team/account content",
+      "sourceId": "divia-ig-transport",
+      "note": "8-slide Instagram carousel posted July 27, 2026; officially reposted by @ditmawa.unpad."
+    },
+    {
+      "id": "ig-transport-likes",
+      "label": "Likes",
+      "value": 150,
+      "display": "150",
+      "unit": "likes",
+      "period": "Snapshot Aug 2, 2026",
+      "attribution": "Divia team/account content",
+      "sourceId": "divia-ig-transport",
+      "note": "Includes like and repost from @ditmawa.unpad."
+    },
+    {
+      "id": "ig-transport-shares",
+      "label": "Shares",
+      "value": 51,
+      "display": "51",
+      "unit": "shares",
+      "period": "Snapshot Aug 2, 2026",
+      "attribution": "Divia team/account content",
+      "sourceId": "divia-ig-transport",
+      "note": "51 shares and 5 reposts within 6 days of posting."
+    },
+    {
+      "id": "tiriz-ig-reel-views",
+      "label": "Average IG Reel views",
+      "value": 3003,
+      "target": 3000,
+      "display": "3,003",
+      "unit": "views per Reel",
+      "period": "Oct 1-Nov 30, 2025",
+      "attribution": "TIRIZ Instagram account",
+      "sourceId": "tiriz-kpi",
+      "note": "100.1% of target—showing video outpaced static IG feed reach."
+    },
+    {
+      "id": "tiriz-ig-followers",
+      "label": "Instagram follower growth",
+      "value": 850,
+      "target": 850,
+      "display": "+850",
+      "unit": "new followers",
+      "period": "Oct 1-Nov 30, 2025",
+      "attribution": "TIRIZ Instagram account",
+      "sourceId": "tiriz-kpi",
+      "note": "100% of campaign target achieved."
+    },
+    {
+      "id": "tiriz-tt-followers",
+      "label": "TikTok follower growth",
+      "value": 100,
+      "target": 100,
+      "display": "+100",
+      "unit": "new followers",
+      "period": "Oct 1-Nov 30, 2025",
+      "attribution": "TIRIZ TikTok account",
+      "sourceId": "tiriz-kpi",
+      "note": "100% of campaign target achieved."
+    },
+    {
+      "id": "tiriz-organic-top",
+      "label": "Top organic Reel views",
+      "value": 37900,
+      "display": "37.9K",
+      "unit": "views",
+      "period": "Oct 1-Nov 30, 2025",
+      "attribution": "TIRIZ organic content",
+      "sourceId": "tiriz-kol",
+      "note": "Highest-performing organic Reel (POV: Diajak Naikin Mood ke Tiriz), reported on page 9."
+    },
+    {
+      "id": "tiriz-kol-er",
+      "label": "KOL engagement rate",
+      "value": 8.8,
+      "display": "8.8%",
+      "unit": "engagement rate",
+      "period": "Oct 1-Nov 30, 2025",
+      "attribution": "Four KOL campaign pieces",
+      "sourceId": "tiriz-kol",
+      "note": "6,072 engagements ÷ 69,024 views across four local creator videos."
     },
     {
       "id": "li-clicks",
@@ -766,8 +878,31 @@
     "period": "May 31-Jul 30, 2026",
     "attribution": "Divia Instagram followers",
     "unit": "% of followers",
+    "followers": 2853,
     "sourceId": "divia-audience",
-    "takeaway": "54.0% were aged 18-24. This helps guide student-oriented content; it does not prove every follower was a student.",
+    "takeaway": "54.0% of followers are aged 18-24 and 61.0% are concentrated in Jatinangor/Cikeruh (38.4%) and Bandung (22.6%)—directly guiding our hyper-local campus utility content.",
+    "locations": [
+      {
+        "label": "Cikeruh, Jawa Barat (Jatinangor)",
+        "value": 38.4
+      },
+      {
+        "label": "Bandung",
+        "value": 22.6
+      },
+      {
+        "label": "Jakarta",
+        "value": 10.5
+      },
+      {
+        "label": "Bekasi",
+        "value": 2.6
+      },
+      {
+        "label": "Rancaekek",
+        "value": 2.3
+      }
+    ],
     "rows": [
       {
         "label": "13-17",
@@ -881,8 +1016,8 @@
           "label": "Department members supervised"
         },
         {
-          "value": "Targets met",
-          "label": "Welcoming Party"
+          "value": "1",
+          "label": "Faculty-wide onboarding led"
         }
       ],
       "logo": "logos/bem-transparent-display.webp",
@@ -930,7 +1065,7 @@
       "sourceId": "ideation",
       "image": "assets/ideation-photo.webp",
       "headline": "Event concept and delivery",
-      "context": "Ideation, part of Epicentrum, is an international competition organized by Communication Management at Fikom Unpad. Participants address social issues through strategic communication and social campaign design.",
+      "context": "Ideation, part of Epicentrum, is an international competition organized by Communication Management at Fikom Unpad—themed 'Together We Thrive: Empowering Marginalized Communities Against Food Insecurity'.",
       "contribution": "As Event Management Staff, I developed concepts for four event segments and delivered the event with a seven-person team.",
       "result": "Turned the segment concepts into activities for the international communication competition.",
       "highlights": [
@@ -1252,15 +1387,15 @@
   },
   "diviaPostCases": {
     "title": "Useful stories. Measurable response.",
-    "snapshot": "Selected post results / snapshot August 12, 2026",
-    "context": "Team/account content. TikTok key metrics were updated August 11; Instagram posting dates are not displayed. These snapshots are separate from the earlier account reports.",
-    "takeaway": "Saves and shares reveal another part of the response to practical campus information. Compare formats using their own platform metrics.",
+    "snapshot": "Selected post results / Aug 2 & Aug 12, 2026 snapshots",
+    "context": "Team/account content across TikTok and Instagram. Each post is paired with its native platform metrics and original proof.",
+    "takeaway": "Practical campus guides earned the highest saves, shares, and official institutional amplification—proving the value of hyper-local utility content.",
     "cases": [
       {
         "id": "transport",
-        "title": "A guide students could keep.",
+        "title": "A guide students kept—and campus leadership amplified.",
         "name": "Cara Mudah Navigasi Angkutan Kampus Unpad",
-        "description": "An eight-slide campus-transport guide pairs a practical student need with a format people can revisit and share.",
+        "description": "An eight-slide campus-transport guide paired a daily student need with a saveable format—earning strong cross-platform traction and an official repost from Direktorat Kemahasiswaan Unpad (@ditmawa.unpad).",
         "platforms": [
           {
             "name": "TikTok",
@@ -1277,6 +1412,24 @@
               "width": 1704,
               "height": 2132,
               "postUrl": "https://www.tiktok.com/@diviaunpadtv/photo/7667092394432662805"
+            }
+          },
+          {
+            "name": "Instagram",
+            "period": "8-slide carousel / posted July 27, 2026 (Aug 2 snapshot)",
+            "endorsement": "Reposted by @ditmawa.unpad",
+            "metricIds": [
+              "ig-transport-views",
+              "ig-transport-likes",
+              "ig-transport-shares"
+            ],
+            "proofId": "divia-ig-transport",
+            "cover": {
+              "file": "assets/divia-posts/divia-transport-instagram.jpg",
+              "alt": "Instagram carousel cover: Cara Mudah Navigasi Angkutan Kampus Unpad with Direktorat Kemahasiswaan Unpad repost badge",
+              "width": 1080,
+              "height": 1350,
+              "postUrl": "https://www.instagram.com/diviaunpadtv/"
             }
           }
         ]
