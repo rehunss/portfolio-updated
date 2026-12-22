@@ -75,7 +75,7 @@ test('document responses, real contents, originals unchanged, desktop and mobile
  for(const width of [390,1440]){await page.setViewportSize({width,height:900});await page.goto('./');for(const file of ['CV_Raihan.pdf','Raihan_Modern_Portfolio.pdf','TIRIZ_Laporan_Kampanye.pdf']){const a=page.locator(`a[href$="${file}"]`).first();await expect(a).toHaveAttribute('target','_blank');expect(new URL((await a.getAttribute('href'))!,page.url()).pathname).toBe(`/portfolio-updated/documents/${file}`);}}
 });
 test('F1 Content Lab retention experiment, cross-platform tab, proof and URL restoration',async({page})=>{
- await page.goto('./#f1');const panel=page.locator('.f1-chart');await expect(panel).toContainText('91.4K+ combined organic views');await expect(panel).toContainText('39.4%');await expect(panel).toContainText('33.0K');
+ await page.goto('./#f1');const panel=page.locator('.f1-chart');await expect(panel).toContainText('30–48s hooks outperformed 60s+ cuts');await expect(panel).toContainText('39.4%');await expect(panel).toContainText('33.0K');expect(await page.locator('.scorecard-pill').count()).toBe(0);
  await panel.getByRole('tab',{name:'TikTok vs. YouTube',exact:true}).click();await expect(panel).toContainText('83.3K');await expect(panel).toContainText('8,097');await expect(panel).toContainText('33.1h');
  await page.reload();await expect(panel.getByRole('tab',{name:'TikTok vs. YouTube'})).toHaveAttribute('aria-selected','true');
 });
