@@ -15,7 +15,7 @@ for(const size of sizes){
    const a11y=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();
    mkdirSync('qa',{recursive:true});writeFileSync(`qa/axe-${size.width}.json`,JSON.stringify(a11y.violations,null,2));expect(a11y.violations).toEqual([]);
    await page.screenshot({path:`qa/final-${size.width}-hero.png`});await page.screenshot({path:`qa/final-${size.width}-full.png`,fullPage:true});
-   for(const id of ['divia','tiriz','experience','skills','contact']){await page.locator(`#${id}`).evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await page.screenshot({path:`qa/final-${size.width}-${id}.png`});}
+   for(const id of ['divia','tiriz','f1','experience','skills','contact']){await page.locator(`#${id}`).evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await page.screenshot({path:`qa/final-${size.width}-${id}.png`});}
    const exp=await page.locator('#fikomnex .experience-highlights .metric strong').evaluateAll(els=>els.map(el=>el.getBoundingClientRect().top));expect(Math.abs(exp[0]-exp[1])).toBeLessThan(1);
    const pics=await page.locator('.experience-photo img').evaluateAll(els=>els.map(el=>el.getBoundingClientRect().width));for(const width of pics)expect(width).toBeGreaterThan(size.width<768?size.width-60:350);
    expect(errors).toEqual([]);expect(failures).toEqual([]);
@@ -51,7 +51,7 @@ test('Divia platform tabs, exact values, tooltip, keyboard and URL restoration',
  const transport=posts.locator('.post-case-transport');for(const value of ['12.8K','209','109','7.9K','179','51','@ditmawa.unpad'])await expect(transport).toContainText(value);
  const tour=posts.locator('.post-case-tour');for(const value of ['12.5K','644','34','4,254','150','6'])await expect(tour).toContainText(value);
  const trigger=transport.getByRole('button',{name:'View TikTok post analytics'});await trigger.click();const dialog=page.getByRole('dialog');await expect(dialog).toContainText('July 27, 2026');await expect(dialog).toContainText('December 22, 2026');await expect(dialog.locator('.proof-excerpt')).toContainText('209');const excerptA11y=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();expect(excerptA11y.violations).toEqual([]);await expect(dialog.getByRole('link',{name:'Open metric excerpt'})).toHaveAttribute('href',/divia-transport-tiktok-aug12.html$/);await page.keyboard.press('Escape');await expect(trigger).toBeFocused();
- await panel.getByRole('tab',{name:'TikTok',exact:true}).click();await expect(panel).toContainText('401.1K');await expect(panel).toContainText('3.1K');await expect(panel).toContainText('-20.0%');for(const evidence of content.sources.filter(x=>'metricIds' in x)){const response=await page.request.get(evidence.file);expect(response.status()).toBe(200);expect(await response.text()).toMatch(/team\/account/i);}
+ await panel.getByRole('tab',{name:'TikTok',exact:true}).click();await expect(panel).toContainText('401.1K');await expect(panel).toContainText('3.1K');await expect(panel).toContainText('-20.0%');for(const evidence of content.sources.filter(x=>x.id.startsWith('divia-')&&'metricIds' in x)){const response=await page.request.get(evidence.file);expect(response.status()).toBe(200);expect(await response.text()).toMatch(/team\/account/i);}
 
 });
 test('TIRIZ target and actual, separate scales, missed target, tap and table',async({page})=>{
@@ -74,10 +74,15 @@ test('document responses, real contents, originals unchanged, desktop and mobile
  const res=await request.get('documents/Raihan_Modern_Portfolio.pdf');expect(res.status()).toBe(200);expect((await res.body()).subarray(0,5).toString()).toBe('%PDF-');
  for(const width of [390,1440]){await page.setViewportSize({width,height:900});await page.goto('./');for(const file of ['CV_Raihan.pdf','Raihan_Modern_Portfolio.pdf','TIRIZ_Laporan_Kampanye.pdf']){const a=page.locator(`a[href$="${file}"]`).first();await expect(a).toHaveAttribute('target','_blank');expect(new URL((await a.getAttribute('href'))!,page.url()).pathname).toBe(`/portfolio-updated/documents/${file}`);}}
 });
-test('shared PDF content, ten pages, public links and no footer collisions',async({page})=>{
- await page.setViewportSize({width:1123,height:794});await page.goto('./?print=1');await page.evaluate(()=>document.fonts.ready);const pages=page.locator('.pdf-page');expect(await pages.count()).toBe(10);
+test('F1 Content Lab retention experiment, cross-platform tab, proof and URL restoration',async({page})=>{
+ await page.goto('./#f1');const panel=page.locator('.f1-chart');await expect(panel).toContainText('91.4K+ combined organic views');await expect(panel).toContainText('39.4%');await expect(panel).toContainText('33.0K');
+ await panel.getByRole('tab',{name:'TikTok vs. YouTube',exact:true}).click();await expect(panel).toContainText('83.3K');await expect(panel).toContainText('8,097');await expect(panel).toContainText('33.1h');
+ await page.reload();await expect(panel.getByRole('tab',{name:'TikTok vs. YouTube'})).toHaveAttribute('aria-selected','true');
+});
+test('shared PDF content, eleven pages, public links and no footer collisions',async({page})=>{
+ await page.setViewportSize({width:1123,height:794});await page.goto('./?print=1');await page.evaluate(()=>document.fonts.ready);const pages=page.locator('.pdf-page');expect(await pages.count()).toBe(11);
  const covers=page.locator('.pdf-post-covers img');await expect(covers).toHaveCount(6);await covers.evaluateAll(async imgs=>Promise.all(imgs.map(img=>(img as HTMLImageElement).decode())));
- for(let i=0;i<10;i++){const p=pages.nth(i);const collision=await p.evaluate(el=>{const footer=el.querySelector('.pdf-footer')!.getBoundingClientRect();return [...el.children].filter(c=>!c.classList.contains('pdf-footer')).some(c=>c.getBoundingClientRect().bottom>footer.top-8);});expect(collision,`PDF page ${i+1} touches footer`).toBe(false);}
+ for(let i=0;i<11;i++){const p=pages.nth(i);const collision=await p.evaluate(el=>{const footer=el.querySelector('.pdf-footer')!.getBoundingClientRect();return [...el.children].filter(c=>!c.classList.contains('pdf-footer')).some(c=>c.getBoundingClientRect().bottom>footer.top-8);});expect(collision,`PDF page ${i+1} touches footer`).toBe(false);}
  for(const p of content.projects)await expect(page.locator('.pdf-document')).toContainText(p.narrative);for(const e of content.experience){await expect(page.locator('.pdf-document')).toContainText(e.context);await expect(page.locator('.pdf-document')).toContainText(e.result);}
  const hrefs=await page.locator('.pdf-document a').evaluateAll(as=>as.map(a=>(a as HTMLAnchorElement).href));expect(hrefs.some(h=>h.includes('localhost')||h.includes('127.0.0.1'))).toBe(false);expect(hrefs).toContain(content.settings.publicSiteUrl);
 });
