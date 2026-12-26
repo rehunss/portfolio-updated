@@ -9,7 +9,7 @@
     "linkedin": "https://www.linkedin.com/in/muhammad-raihan-ramadhan-76021728b",
     "portrait": "assets/portrait-960.webp",
     "cv": "documents/CV_Raihan.pdf",
-    "portfolio": "documents/Raihan_Modern_Portfolio.pdf?v=20261223",
+    "portfolio": "documents/Raihan_Modern_Portfolio.pdf?v=20261226",
     "campaignReport": "documents/TIRIZ_Laporan_Kampanye.pdf",
     "campaignReportUrl": "https://rehunss.github.io/portfolio-updated/documents/TIRIZ_Laporan_Kampanye.pdf"
   },
@@ -275,25 +275,20 @@
       "name": "Divia Unpad TV",
       "category": "Marketing communication internship",
       "period": "Jun-Jul 2026",
+      "summaryMetric": "401.1K views · @ditmawa.unpad repost",
       "headline": "A campus voice, across three platforms.",
       "narrative": "Inside Divia Unpad TV’s three-person marketing team, I translated audience demographics (54.0% aged 18–24; 61.0% in Jatinangor and Bandung) into hyper-local campus guides, launched the organization’s LinkedIn page from scratch, and streamlined media-partnership workflows—earning an official Instagram repost from @ditmawa.unpad.",
       "contribution": "Content planning, LinkedIn copy & activation, audience analysis, company profile, and media-partnership workflow.",
       "takeaway": "Pair audience insights with platform-native formats—and evaluate reach, conversion, and brand amplification together.",
-      "sample": "assets/divia-sample.webp",
-      "sampleAlt": "Divia's published career-tips carousel on LinkedIn.",
-      "sampleCaption": "Published work · Career tips for future media interns",
+      "sample": "assets/divia-posts/divia-transport-instagram.jpg",
+      "sampleAlt": "Instagram carousel cover for Cara Mudah Navigasi Angkutan Kampus Unpad, officially reposted by @ditmawa.unpad.",
+      "sampleCaption": "Published work · Campus transport guide reposted by @ditmawa.unpad",
       "sourceIds": [
         "divia-tiktok",
         "divia-tt-overview",
         "divia-ig",
         "divia-audience",
-        "divia-ig-transport",
-        "divia-linkedin",
-        "divia-tt-transport",
-        "divia-tt-tour",
-        "divia-ig-tour",
-        "divia-tt-ambassadors",
-        "divia-ig-ambassadors"
+        "divia-linkedin"
       ],
       "metricIds": [
         "tt-account-views",
@@ -312,6 +307,7 @@
       "name": "TIRIZ",
       "category": "Academic client campaign · Pancarona team",
       "period": "Oct-Nov 2025",
+      "summaryMetric": "10/11 KPIs met · 69K KOL views",
       "headline": "From an ice-cream story to a real-world moment.",
       "narrative": "With our five-person Pancarona team, I planned and executed a two-month integrated campaign for TIRIZ ice cream—combining short-form social storytelling, four local micro-KOL collaborations, and the Choose Your Mood campus booth activation to connect digital discovery with real-world engagement.",
       "contribution": "Campaign strategy, editorial planning, content execution, and support for creator and offline activation.",
@@ -341,6 +337,7 @@
       "name": "Cakradata",
       "category": "Marketing internship",
       "period": "Jan-Feb 2025",
+      "summaryMetric": "13K top post · 5.1K on-camera",
       "headline": "Making technology relevant to student life.",
       "narrative": "During my marketing internship at Cakradata, I translated student laptop needs and campus trends into soft-selling scripts, Axioo event coverage, and on-camera product explainers built for TikTok discovery.",
       "contribution": "Audience research, student-focused content planning, soft-selling copy, and on-camera multimedia delivery.",
@@ -366,6 +363,7 @@
       "name": "All You Need to Know F1",
       "category": "Independent content lab · AI-assisted 3D production",
       "period": "Nov-Dec 2026",
+      "summaryMetric": "91.4K+ solo views · 96.1% FYP",
       "headline": "Turning technical motorsport into 3D short-form stories.",
       "narrative": "I built @allyouneedtoknowf1 from zero followers as an independent English-language content lab—pairing AI-assisted 3D animation workflows with structured retention A/B testing across TikTok and YouTube Shorts to prove how frame-one visual hooks drive international discovery without an existing audience base.",
       "contribution": "Solo end-to-end ownership: niche positioning, scriptwriting, AI-assisted 3D animation pipeline, publishing cadence, and retention/A-B analytics.",
@@ -399,7 +397,7 @@
       "period": "May 31-Jul 30, 2026",
       "attribution": "Divia Instagram account",
       "sourceId": "divia-ig",
-      "note": "Rounded value as displayed; views can include repeat viewing."
+      "note": "60-day total across 10 Reels (includes repeat plays)."
     },
     {
       "id": "ig-viewers",
@@ -410,7 +408,7 @@
       "period": "May 31-Jul 30, 2026",
       "attribution": "Divia Instagram account",
       "sourceId": "divia-ig",
-      "note": "Rounded value as displayed; distinct from view count."
+      "note": "~3.85× Divia's 2,853 follower base."
     },
     {
       "id": "ig-shares",
@@ -421,7 +419,7 @@
       "period": "May 31-Jul 30, 2026",
       "attribution": "Divia Instagram account",
       "sourceId": "divia-ig",
-      "note": "Report aggregate. Not a count for one selected post."
+      "note": "60-day Reels total across 10 posts."
     },
     {
       "id": "ig-saves",
@@ -432,7 +430,7 @@
       "period": "May 31-Jul 30, 2026",
       "attribution": "Divia Instagram account",
       "sourceId": "divia-ig",
-      "note": "Report aggregate; does not prove the reason each user saved content."
+      "note": "60-day Reels total across 10 posts."
     },
     {
       "id": "tt-total",
@@ -443,7 +441,7 @@
       "period": "Snapshot in Jun 1-Jul 29, 2026 report",
       "attribution": "Divia TikTok account",
       "sourceId": "divia-tiktok",
-      "note": "All-time stock. Not the number gained during this period."
+      "note": "Account total as of Jul 29, 2026."
     },
     {
       "id": "tt-net",
@@ -454,7 +452,7 @@
       "period": "Jun 1-Jul 29, 2026",
       "attribution": "Divia TikTok account",
       "sourceId": "divia-tiktok",
-      "note": "Net follower additions. +31.5% compares this net measure with the comparison period, not total follower growth."
+      "note": "60-day net gain (+31.5% faster than prior period)."
     },
     {
       "id": "li-ctr",
@@ -465,7 +463,7 @@
       "period": "Jun 2-Jul 29, 2026 export; post Jun 19",
       "attribution": "Divia LinkedIn team content",
       "sourceId": "divia-linkedin",
-      "note": "104 clicks / 160 impressions × 100. Export lists a teammate as poster; this is a team content result."
+      "note": "104 clicks / 160 impressions (team content)."
     },
     {
       "id": "li-launch",
@@ -476,7 +474,7 @@
       "period": "Jun 2-Jul 29, 2026 export; post Jun 4",
       "attribution": "Divia LinkedIn account",
       "sourceId": "divia-linkedin",
-      "note": "All posts worksheet; Raihan listed as poster."
+      "note": "32× initial follower base · published by Raihan."
     },
     {
       "id": "li-sop",
@@ -487,7 +485,7 @@
       "period": "Jun 2-Jul 29, 2026 export; post Jun 8",
       "attribution": "Divia LinkedIn account",
       "sourceId": "divia-linkedin",
-      "note": "All posts worksheet; Raihan listed as poster."
+      "note": "20× initial follower base · published by Raihan."
     },
     {
       "id": "li-carousel",
@@ -498,7 +496,7 @@
       "period": "Jun 2-Jul 29, 2026 export; post Jun 19",
       "attribution": "Divia LinkedIn team content",
       "sourceId": "divia-linkedin",
-      "note": "104 clicks. Same result as 65.0% CTR; no individual credit assigned for posting."
+      "note": "65.0% CTR (104 slide/post clicks · team post)."
     },
     {
       "id": "tiriz-stories",
@@ -718,18 +716,18 @@
       "period": "Jun 2-Jul 29, 2026 UTC export; post Jun 19",
       "attribution": "Divia LinkedIn team content",
       "sourceId": "divia-linkedin",
-      "note": "104 / 160 x 100 = 65.0% CTR."
+      "note": "65.0% CTR across 160 impressions (team post)."
     },
     {
       "id": "tt-comparison",
-      "label": "Net followers vs. comparison period",
+      "label": "Net follower pace",
       "value": 31.5,
       "display": "+31.5%",
       "unit": "change in net followers",
       "period": "Jun 1-Jul 29, 2026",
       "attribution": "Divia TikTok account",
       "sourceId": "divia-tiktok",
-      "note": "Comparison of net followers, not total-follower growth."
+      "note": "Faster net follower gain vs. prior 60-day period."
     },
     {
       "id": "tt-account-views",
@@ -740,7 +738,7 @@
       "period": "Jun 1-Jul 29, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-overview",
-      "note": "Rounded account total as displayed. 20.0% below the comparison period; not unique reach."
+      "note": "60-day account total (-20.0% vs. prior period)."
     },
     {
       "id": "tt-account-shares",
@@ -751,7 +749,7 @@
       "period": "Jun 1-Jul 29, 2026",
       "attribution": "Divia team/account content",
       "sourceId": "divia-tt-overview",
-      "note": "Rounded account total as displayed. 23.1% below the comparison period."
+      "note": "60-day account total (-23.1% vs. prior period)."
     },
     {
       "id": "tt-transport-views",
@@ -1150,12 +1148,12 @@
       "result": "Secured and coordinated five faculty-level student-organization media partnerships through outreach and follow-up.",
       "highlights": [
         {
-          "value": "2",
-          "label": "People in the sponsorship team"
+          "value": "5",
+          "label": "Student-org media partners"
         },
         {
-          "value": "5",
-          "label": "Fikom Unpad student-organization media partners"
+          "value": "2",
+          "label": "Sponsorship team members"
         }
       ],
       "logo": "logos/bem-transparent-display.webp",
@@ -1214,10 +1212,6 @@
         {
           "value": "14",
           "label": "Department members supervised"
-        },
-        {
-          "value": "1",
-          "label": "Faculty-wide onboarding led"
         }
       ],
       "logo": "logos/bem-transparent-display.webp",
@@ -1414,24 +1408,14 @@
       ]
     },
     "divia": {
-      "src": "assets/divia-960.webp",
-      "width": 940,
-      "height": 631,
+      "src": "assets/divia-posts/divia-transport-instagram.jpg",
+      "width": 1080,
+      "height": 1350,
       "variants": [
         {
-          "src": "assets/divia-480.webp",
-          "width": 480,
-          "height": 322
-        },
-        {
-          "src": "assets/divia-960.webp",
-          "width": 940,
-          "height": 631
-        },
-        {
-          "src": "assets/divia-1440.webp",
-          "width": 940,
-          "height": 631
+          "src": "assets/divia-posts/divia-transport-instagram.jpg",
+          "width": 1080,
+          "height": 1350
         }
       ]
     },
